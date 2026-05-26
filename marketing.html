@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="index, follow">
+<title>Dominó Caribeño — El juego del barrio, en línea</title>
+<meta name="description" content="Dominó al estilo caribeño con multijugador en línea. Variantes dominicana, puertorriqueña, cubana, jamaicana, heads-up y Mexican Train. Liga por temporada y chat rápido.">
+<meta property="og:title" content="Dominó Caribeño — El juego del barrio">
+<meta property="og:description" content="Juega dominó al estilo caribeño con tus panas. Variantes del Caribe, multijugador 2v2 en línea y liga por temporada.">
+<meta property="og:type" content="website">
+<style>
+  :root{
+    --bg:#0e0b07; --panel:#16110a; --panel2:#1d1409;
+    --parchment:#efe6d2; --muted:#b6a98c; --gold:#f5c43c; --teal:#2fb59a;
+    --line:rgba(239,230,210,.10);
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0; background:var(--bg); color:var(--parchment);
+    font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    padding:0 0 64px;
+  }
+  .wrap{max-width:860px; margin:0 auto; padding:0 20px}
+  header.hero{
+    background:linear-gradient(160deg,#071e1c 0%,#0b2d1b 38%,#1d1409 78%,#0e0b07 100%);
+    border-bottom:1px solid var(--line); padding:56px 20px 46px; text-align:center;
+  }
+  .hero .kicker{color:var(--teal); font-weight:800; letter-spacing:3px; text-transform:uppercase; font-size:.72rem; margin-bottom:14px}
+  .hero h1{
+    margin:0 0 10px; font-size:3rem; font-weight:900; letter-spacing:4px;
+    font-family:Georgia,"Times New Roman",serif;
+    background:linear-gradient(90deg,#fff0c8,#f5c43c 40%,#e8a444 70%,#fff0c8);
+    -webkit-background-clip:text; background-clip:text; color:transparent;
+    text-shadow:0 2px 18px rgba(232,164,68,.25);
+  }
+  .hero .tagline{color:var(--parchment); font-size:1.05rem; margin:0 0 6px; font-weight:600}
+  .hero .sub{color:var(--muted); font-size:.92rem; margin:0}
+  .hero .pill{display:inline-block; margin-top:20px; padding:8px 16px; border:1px solid rgba(245,196,60,.4); border-radius:999px; color:var(--gold); font-size:.82rem; font-weight:700}
+  main{margin-top:34px}
+  .lead{font-size:1.06rem; color:rgba(239,230,210,.9); text-align:center; max-width:640px; margin:0 auto 34px}
+  .grid{display:grid; grid-template-columns:1fr 1fr; gap:16px}
+  @media (max-width:640px){ .grid{grid-template-columns:1fr} .hero h1{font-size:2.3rem} }
+  section.card{
+    background:linear-gradient(180deg,var(--panel) 0%,var(--panel2) 100%);
+    border:1px solid var(--line); border-radius:16px; padding:20px 22px;
+  }
+  .card h2{font-size:1.06rem; font-weight:800; color:var(--gold); margin:0 0 12px; letter-spacing:.3px}
+  ul{margin:0; padding-left:1.15rem}
+  li{margin:0 0 10px; color:rgba(239,230,210,.9)}
+  li:last-child{margin-bottom:0}
+  li b{color:var(--parchment)}
+  p{margin:0 0 12px; color:rgba(239,230,210,.9)}
+  p:last-child{margin-bottom:0}
+  .full{grid-column:1 / -1}
+  footer{max-width:860px; margin:40px auto 0; padding:0 20px; color:var(--muted); font-size:.78rem; text-align:center; border-top:1px solid var(--line); padding-top:22px}
+  .pagenav{margin-bottom:10px}
+  .pagenav a{color:var(--gold); text-decoration:none; margin:0 6px}
+  .pagenav a:hover{text-decoration:underline}
+</style>
+</head>
+<body>
+  <header class="hero">
+    <div class="kicker">El juego del barrio</div>
+    <h1>DOMINÓ</h1>
+    <p class="tagline">Dominó Caribeño — reglas del barrio, online</p>
+    <p class="sub">Juega dominó al estilo caribeño con tus panas, en tu idioma.</p>
+    <span class="pill">Próximamente en el App Store</span>
+  </header>
+
+  <div class="wrap">
+    <main>
+      <p class="lead">Dominó Caribeño es el dominó que se juega en el barrio — con las reglas que conoces de casa, contra la máquina o en línea con tus amigos en tiempo real.</p>
+
+      <div class="grid">
+        <section class="card full">
+          <h2>Variantes incluidas</h2>
+          <ul>
+            <li><b>Dominicana</b> — gana el doble-seis, conteo a 200</li>
+            <li><b>Puertorriqueña</b> — capicúa cuenta doble</li>
+            <li><b>Cubana</b> — al chuchazo</li>
+            <li><b>Jamaicana</b> — partner-pass de seis manos</li>
+            <li><b>Heads-up</b> — uno contra uno</li>
+            <li><b>Mexican Train</b> — el clásico del tren</li>
+          </ul>
+        </section>
+
+        <section class="card">
+          <h2>Multijugador en línea</h2>
+          <p>Crea una mesa, comparte un código de 6 letras y juega 2v2 con tus amigos en tiempo real. Si alguien no llega a tiempo, los bots de IA llenan las plazas para que nunca esperes solo.</p>
+        </section>
+
+        <section class="card">
+          <h2>Liga por temporada</h2>
+          <p>Tu rating sube y baja con cada partida en línea contra humanos. Sube de Bronce a Maestro y mira tu posición en la tabla de líderes.</p>
+        </section>
+
+        <section class="card">
+          <h2>Chat rápido</h2>
+          <p>Reacciona con frases instantáneas — «¡Tranque!», «¡Capicúa!», «Pasa hermano» — sin teclear nada y sin texto libre.</p>
+        </section>
+
+        <section class="card">
+          <h2>Hecho para el Caribe</h2>
+          <p>Diseñado en español, con la sensación de la mesa de tu casa. Sin anuncios y sin rastreo de terceros.</p>
+        </section>
+      </div>
+    </main>
+  </div>
+
+  <footer>
+    <nav class="pagenav">
+      <a href="marketing.html">Inicio</a> ·
+      <a href="./">Privacidad</a> ·
+      <a href="terms.html">Términos</a> ·
+      <a href="support.html">Soporte</a>
+    </nav>
+    <div>Dominó Caribeño · El juego del barrio · soporte@dominocaribe.app</div>
+  </footer>
+</body>
+</html>
